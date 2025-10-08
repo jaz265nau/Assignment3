@@ -1,0 +1,6 @@
+Node2D
+Area2D
+CollisionShape2D
+CharacterBody2D
+Timer
+RigidBody2D

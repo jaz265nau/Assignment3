@@ -1,0 +1,30 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1759880797
+icon.svg::CompressedTexture2D::3053685159311820883::1759904680::1759904680::1::::<><><>0<>0<>5b983fe767a62effae0fc1a0bd7fc55e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main_game.tscn::PackedScene::345185371535299182::1759904680::0::1::::<><><>0<>0<><>::uid://c1xoar43nb7ui::::res://Entities/player.tscn<>res://Scripts/EnemySpawner.cs<>uid://cn8f62jy1w4e6::::res://Entities/enemy.tscn
+README.md::TextFile::-1::1759904680::0::1::::<><><>0<>0<><>::
+::res://Entities/::1759880783
+bullet.tscn::PackedScene::589911370351228256::1759904680::0::1::::<><><>0<>0<><>::res://Scripts/bullet.cs<>uid://cijwl5af31vqa::::res://Sprites/Capsule.png
+enemy.tscn::PackedScene::5753781178299266731::1759904680::0::1::::<><><>0<>0<><>::uid://ce8r5sw4t6sn2::::res://Sprites/Enemy.png<>res://Scripts/Enemy.cs<>res://Scripts/Health.cs
+player.tscn::PackedScene::6646082967203071176::1759904680::0::1::::<><><>0<>0<><>::uid://dmrdmfax4elf7::::res://Sprites/Top Down Shooter.png<>res://Scripts/player.cs<>res://Scripts/Health.cs<>res://Scripts/Gun.cs<>uid://in00vypwu25y::::res://Entities/bullet.tscn
+::res://Entities/Flocking/::1759880783
+boid_agent.tscn::PackedScene::-1::1759904680::0::1::::<><><>0<>0<><>::res://Scripts/Flocking/FlockAgent.cs
+::res://Scenes/::1759880783
+door_trigger.tscn::PackedScene::-1::1759904680::0::1::::<><><>0<>0<><>::res://Scripts/Flocking/DoorTrigger.cs
+flock_controller.tscn::PackedScene::-1::1759904680::0::1::::<><><>0<>0<><>::res://Scripts/Flocking/FlockController.cs<>res://Entities/Flocking/boid_agent.tscn
+main_game_boids.tscn::PackedScene::-1::1759904680::0::1::::<><><>0<>0<><>::res://main_game.tscn<>res://Scenes/flock_controller.tscn<>res://Scenes/door_trigger.tscn
+::res://Scripts/::1759880783
+bullet.cs::CSharpScript::4423655719900863178::1759904680::0::1::::<>RigidBody2D<><>0<>0<><>::
+Enemy.cs::CSharpScript::5871421103025680456::1759904680::0::1::::<>CharacterBody2D<><>0<>0<><>::
+EnemySpawner.cs::CSharpScript::7909422042305923352::1759904680::0::1::::<>Node2D<><>0<>0<><>::
+Gun.cs::CSharpScript::7567477202248033293::1759904680::0::1::::<>Node2D<><>0<>0<><>::
+Health.cs::CSharpScript::3445616333431918503::1759904680::0::1::::<>Node2D<><>0<>0<><>::
+player.cs::CSharpScript::6715664963062560338::1759904680::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://Scripts/Flocking/::1759880783
+DoorTrigger.cs::CSharpScript::1140293187573045039::1759904680::0::1::::<><><>0<>0<><>::
+FlockAgent.cs::CSharpScript::7170898860108974355::1759904680::0::1::::<><><>0<>0<><>::
+FlockController.cs::CSharpScript::8598124971325512766::1759904680::0::1::::<><><>0<>0<><>::
+::res://Sprites/::1759880783
+Capsule.png::CompressedTexture2D::5354288509816960804::1759904680::1759904680::1::::<><><>0<>0<>e18a3a07d9ff97dbae43a9a96e064b84<>res://.godot/imported/Capsule.png-fb0b4d67757e6711812c0e336086af42.ctex::
+Enemy.png::CompressedTexture2D::5122807951266738149::1759904680::1759904680::1::::<><><>0<>0<>7596c566b72223c23addb1df819bf1df<>res://.godot/imported/Enemy.png-4f2f37ccc9d782f4030225b9d1bff284.ctex::
+Top Down Shooter.png::CompressedTexture2D::8036826440760555462::1759904680::1759904680::1::::<><><>0<>0<>3e402f79c1d231df3980c5af7bd943a7<>res://.godot/imported/Top Down Shooter.png-483311c2f79459f9b50cea4ef44c5d79.ctex::

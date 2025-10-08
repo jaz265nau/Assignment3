@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://cn8f62jy1w4e6"]
+
+[ext_resource type="Texture2D" uid="uid://ce8r5sw4t6sn2" path="res://Sprites/Enemy.png" id="1_5yi2q"]
+[ext_resource type="Script" path="res://Scripts/Enemy.cs" id="1_6jomp"]
+[ext_resource type="Script" path="res://Scripts/Health.cs" id="2_h6wfq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rc5bd"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qbatl"]
+radius = 24.0
+
+[node name="Enemy" type="CharacterBody2D" groups=["enemy"]]
+motion_mode = 1
+script = ExtResource("1_6jomp")
+
+[node name="Health" type="Node2D" parent="."]
+script = ExtResource("2_h6wfq")
+max_health = 20.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_rc5bd")
+
+[node name="GFX" type="Sprite2D" parent="."]
+rotation = 1.5708
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_5yi2q")
+
+[node name="AttackRange" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackRange"]
+shape = SubResource("CircleShape2D_qbatl")
+
+[connection signal="body_entered" from="AttackRange" to="." method="OnAttackRangeBodyEnter"]
+[connection signal="body_exited" from="AttackRange" to="." method="OnAttackRangeBodyExit"]

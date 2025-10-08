@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://in00vypwu25y"]
+
+[ext_resource type="Script" path="res://Scripts/bullet.cs" id="1_ennje"]
+[ext_resource type="Texture2D" uid="uid://cijwl5af31vqa" path="res://Sprites/Capsule.png" id="1_u5wbi"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2lrh7"]
+radius = 4.0
+height = 16.0
+
+[node name="Bullet" type="RigidBody2D"]
+gravity_scale = 0.0
+max_contacts_reported = 1
+contact_monitor = true
+lock_rotation = true
+script = ExtResource("1_ennje")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_2lrh7")
+
+[node name="GFX" type="Sprite2D" parent="."]
+modulate = Color(1, 0.807843, 0, 1)
+rotation = 1.5708
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_u5wbi")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]

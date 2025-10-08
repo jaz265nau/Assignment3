@@ -1,0 +1,17 @@
+
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://main_game.tscn" id="1_base"]
+[ext_resource type="PackedScene" path="res://Scenes/flock_controller.tscn" id="2_flock"]
+[ext_resource type="PackedScene" path="res://Scenes/door_trigger.tscn" id="3_trigger"]
+
+[node name="MainGame_Boids" type="Node2D"]
+
+[node name="MainGame" parent="." instance=ExtResource("1_base")]
+
+[node name="FlockController" parent="." instance=ExtResource("2_flock")]
+PlayerPath = NodePath("../MainGame/Player")
+
+[node name="ChaseDoor" parent="." instance=ExtResource("3_trigger")]
+FlockControllerPath = NodePath("../FlockController")
+position = Vector2(640, 360)

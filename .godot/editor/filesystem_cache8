@@ -1,0 +1,18 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1697620849
+icon.svg::CompressedTexture2D::3053685159311820883::1695206711::1695206718::1::::<><>::
+main_game.tscn::PackedScene::345185371535299182::1697464591::0::1::::<><>::uid://c1xoar43nb7ui::::res://Entities/player.tscn<>uid://cn8f62jy1w4e6::::res://Entities/enemy.tscn
+::res://Entities/::1697107417
+bullet.tscn::PackedScene::589911370351228256::1697107417::0::1::::<><>::res://Scripts/bullet.cs<>uid://cijwl5af31vqa
+enemy.tscn::PackedScene::5753781178299266731::1697107417::0::1::::<><>::uid://ce8r5sw4t6sn2
+player.tscn::PackedScene::6646082967203071176::1697107417::0::1::::<><>::uid://dmrdmfax4elf7
+::res://Scripts/::1697106878
+bullet.cs::CSharpScript::-1::1697107300::0::1::::<><>::
+Enemy.cs::CSharpScript::-1::1697107398::0::1::::<><>::
+Gun.cs::CSharpScript::-1::1695373113::0::1::::<><>::
+Health.cs::CSharpScript::-1::1697106995::0::1::::<><>::
+player.cs::CSharpScript::-1::1695207609::0::1::::<><>::
+::res://Sprites/::1695206914
+Capsule.png::CompressedTexture2D::5354288509816960804::1695206914::1695206914::1::::<><>::
+Enemy.png::CompressedTexture2D::5122807951266738149::1695206914::1695206914::1::::<><>::
+Top Down Shooter.png::CompressedTexture2D::8036826440760555462::1695206914::1695206914::1::::<><>::

@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://e6hfgpijtchq"]
+
+[ext_resource type="PackedScene" uid="uid://c1xoar43nb7ui" path="res://Entities/player.tscn" id="1_1dgsb"]
+[ext_resource type="Script" path="res://Scripts/EnemySpawner.cs" id="2_4lp6f"]
+[ext_resource type="PackedScene" uid="uid://cn8f62jy1w4e6" path="res://Entities/enemy.tscn" id="2_8xcj5"]
+
+[node name="MainGame" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_1dgsb")]
+position = Vector2(625, 344)
+
+[node name="EnemySpawner" type="Node2D" parent="." node_paths=PackedStringArray("spawn_points")]
+script = ExtResource("2_4lp6f")
+enemy_scn = ExtResource("2_8xcj5")
+spawn_points = [NodePath("SpawnPoint"), NodePath("SpawnPoint2"), NodePath("SpawnPoint3"), NodePath("SpawnPoint4")]
+
+[node name="SpawnPoint" type="Node2D" parent="EnemySpawner"]
+
+[node name="SpawnPoint2" type="Node2D" parent="EnemySpawner"]
+position = Vector2(1280, 0)
+
+[node name="SpawnPoint3" type="Node2D" parent="EnemySpawner"]
+position = Vector2(1280, 736)
+
+[node name="SpawnPoint4" type="Node2D" parent="EnemySpawner"]
+position = Vector2(0, 736)

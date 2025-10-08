@@ -1,0 +1,31 @@
+[gd_scene load_steps=7 format=3 uid="uid://c1xoar43nb7ui"]
+
+[ext_resource type="Texture2D" uid="uid://dmrdmfax4elf7" path="res://Sprites/Top Down Shooter.png" id="1_h66fn"]
+[ext_resource type="Script" path="res://Scripts/player.cs" id="1_k6sgi"]
+[ext_resource type="Script" path="res://Scripts/Health.cs" id="2_6fgx3"]
+[ext_resource type="Script" path="res://Scripts/Gun.cs" id="3_gies4"]
+[ext_resource type="PackedScene" uid="uid://in00vypwu25y" path="res://Entities/bullet.tscn" id="4_iub3s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sdxwk"]
+radius = 32.0
+
+[node name="Player" type="CharacterBody2D" groups=["player"]]
+motion_mode = 1
+script = ExtResource("1_k6sgi")
+
+[node name="Health" type="Node2D" parent="."]
+script = ExtResource("2_6fgx3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_sdxwk")
+
+[node name="GFX" type="Sprite2D" parent="."]
+position = Vector2(5, 0)
+rotation = 1.5708
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_h66fn")
+
+[node name="Gun" type="Node2D" parent="."]
+position = Vector2(64, 0)
+script = ExtResource("3_gies4")
+bullet_scn = ExtResource("4_iub3s")

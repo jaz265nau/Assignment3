@@ -1,0 +1,12 @@
+
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Flocking/FlockController.cs" id="1_7yq8y"]
+[ext_resource type="PackedScene" path="res://Entities/Flocking/boid_agent.tscn" id="2_zzbbk"]
+
+[node name="FlockController" type="Node2D"]
+script = ExtResource("1_7yq8y")
+AgentScene = ExtResource("2_zzbbk")
+AgentCount = 40
+SpawnArea = Rect2(120, 80, 1040, 560)
+WorldBounds = Rect2(0, 0, 1280, 720)
